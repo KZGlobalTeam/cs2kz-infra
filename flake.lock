@@ -24,11 +24,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1796988739,
-        "narHash": "sha256-labE4PxT+OHzItIVGad2U4xavwCjdg9OHL6DBXTxFIU=",
+        "lastModified": 1796998719,
+        "narHash": "sha256-D3s4peqKO2Zy/jwgaZd44duOILHsC01UdYBe0kVEZk8=",
         "owner": "KZGlobalTeam",
         "repo": "cs2kz-api",
-        "rev": "1ec1d1b32e619099b8f4813108cc5105b3c8118b",
+        "rev": "a4963d49c33f8d6ba772cc03c80b6a874c4587ee",
         "type": "github"
       },
       "original": {
